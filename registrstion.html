@@ -1,0 +1,79 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration Portal</title>
+    <link rel="stylesheet" href="waste.css">
+</head>
+<body>
+    
+    <div class="navbar">
+        <div class="logo">Student Portal</div>
+        <ul>
+           <nav>
+    <ul>
+        <li><a href="home.html"> Home</a></li>
+        <li><a href="registrstion.html"> Registration</a></li>
+        <li><a href="course.html"> Courses</a></li>
+        <li><a href="help.html"> Help</a></li>
+    </ul>
+</nav>
+        </ul>
+    </div>
+    <div class="container">
+        <div class="formcard">
+            <h2>Student Registration</h2>
+            <input required type="text" id="name" placeholder="Student Name">
+            <input required type="email" id="email" placeholder="Email Address">
+            <input required type="text" id="studentId" placeholder="Student ID">
+            <select id="course">
+                <option value="">Select Course</option>
+                <option>BCA</option>
+                <option>BSc</option>
+                <option>BTech</option>
+                <option>B.E</option>
+                 <option>M.E</option>
+                <option>MBA</option>
+                <option>MCA</option>
+            </select>
+            <select id="semester">
+                <option value="">Select Semester</option>
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+                <option>6</option>
+                <option>7</option>
+                <option>8</option>
+            </select>
+            <input required type="password" id="password" placeholder="Password">
+            <input required type="password" id="confirmPassword" placeholder="Confirm Password">
+            <button onclick="register()">Register</button>
+            <input type="reset"id="Reset" >
+            
+            <p id="message"></p>
+        </div>
+        <div class="infocard">
+            <h3>Important Instructions</h3>
+            <ul>
+                <li>Open the official portal link provided by your institution.</li>
+                <li>Enter your credentials (student ID, email, or registration number).</li>
+                <li>All fields are mandatory.</li>
+                <li>Fill in your full name exactly as in official records.</li>
+                <li>Enter date of birth, gender, and contact details (phone, email).</li>
+                <li>Check eligibility criteria before submitting.</li>
+                <li>Passport size photo (JPEG/PNG, within size limit)</li>
+                <li>Select the course/program you are applying for.</li>
+                <li>Use a valid email address.</li>
+                <li>Password must be at least 6 characters.</li>
+                <li>Contact admin for support.</li>
+                <li>Avoid leaving mandatory fields blank.</li>
+                <li>Correct spelling mistakes or missing fields.</li>
+                <li>Double check all entries before final submission.</li>
+                <li>Click “Registration” after reviewing.</li>
+            </ul>
+        </div>
+    </div>
+    <script src="waste.js"></script>
+</body>
+</html>
